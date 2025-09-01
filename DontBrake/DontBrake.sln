@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoogleMobileAds", "GoogleMobileAds.csproj", "{8FA12FDC-CCAE-853B-181C-3EE3DFD9DFEA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{D5409F98-5D9C-1C04-8938-6FF6C98ED166}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{B75379B3-DBED-0EB2-7A37-474AF4F5BF44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoogleMobileAds.Editor", "GoogleMobileAds.Editor.csproj", "{E310D2E0-5922-FD8E-D556-A15F6ABFEC2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor-firstpass", "Assembly-CSharp-Editor-firstpass.csproj", "{B3D1C364-6357-32E3-523C-F7E734B2C6C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{C9892C74-97AD-6767-AD15-FDF0AA214385}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8FA12FDC-CCAE-853B-181C-3EE3DFD9DFEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FA12FDC-CCAE-853B-181C-3EE3DFD9DFEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FA12FDC-CCAE-853B-181C-3EE3DFD9DFEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FA12FDC-CCAE-853B-181C-3EE3DFD9DFEA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5409F98-5D9C-1C04-8938-6FF6C98ED166}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5409F98-5D9C-1C04-8938-6FF6C98ED166}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5409F98-5D9C-1C04-8938-6FF6C98ED166}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5409F98-5D9C-1C04-8938-6FF6C98ED166}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B75379B3-DBED-0EB2-7A37-474AF4F5BF44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B75379B3-DBED-0EB2-7A37-474AF4F5BF44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B75379B3-DBED-0EB2-7A37-474AF4F5BF44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B75379B3-DBED-0EB2-7A37-474AF4F5BF44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E310D2E0-5922-FD8E-D556-A15F6ABFEC2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E310D2E0-5922-FD8E-D556-A15F6ABFEC2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E310D2E0-5922-FD8E-D556-A15F6ABFEC2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E310D2E0-5922-FD8E-D556-A15F6ABFEC2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B3D1C364-6357-32E3-523C-F7E734B2C6C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3D1C364-6357-32E3-523C-F7E734B2C6C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3D1C364-6357-32E3-523C-F7E734B2C6C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3D1C364-6357-32E3-523C-F7E734B2C6C7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9892C74-97AD-6767-AD15-FDF0AA214385}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9892C74-97AD-6767-AD15-FDF0AA214385}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9892C74-97AD-6767-AD15-FDF0AA214385}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9892C74-97AD-6767-AD15-FDF0AA214385}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
