@@ -32,15 +32,22 @@ public class MainSystem : MonoBehaviour
                 {
                     if (hit.collider.name == "b_tryagain")
                     {
-                        GameObject.Find("ADS").SendMessage("ShowInterstitial");
+                        // GameObject.Find("ADS").SendMessage("ShowInterstitial");
                         GetComponent<AudioSource>().Play();
                         hit.collider.gameObject.AddComponent<ButtonClickEffect>();
                         Application.LoadLevel(Application.loadedLevel);
                     }
 
+                    if (hit.collider.name == "LeaderboardButtonGINVO")
+                    {
+                        GetComponent<AudioSource>().Play();
+                        hit.collider.gameObject.AddComponent<ButtonClickEffect>();
+                        ScoreManagerGINVO.Instance.ShowLeaderboard();
+                    }
+
                     if (hit.collider.name == "b_mainmenu")
                     {
-                        GameObject.Find("ADS").SendMessage("ShowInterstitial");
+                        // GameObject.Find("ADS").SendMessage("ShowInterstitial");
                         GetComponent<AudioSource>().Play();
                         hit.collider.gameObject.AddComponent<ButtonClickEffect>();
                         Application.LoadLevel("menu");

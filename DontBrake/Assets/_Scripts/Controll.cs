@@ -77,6 +77,7 @@ public class Controll : MonoBehaviour
         {
             collision.gameObject.GetComponent<OnCar>().carCrash = true;
             carCrash = true;
+            ScoreManagerGINVO.Instance.SubmitPlayerScore(crossed);
 
             Instantiate(hitEffect, transform.position + new Vector3(0, 5, 0), hitEffect.transform.rotation);
 

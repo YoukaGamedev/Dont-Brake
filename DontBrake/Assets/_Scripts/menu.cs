@@ -36,6 +36,13 @@ public class menu : MonoBehaviour
                         Application.LoadLevel("gameplay");
                     }
 
+                    if (hit.collider.name == "LeaderboardButtonGINVO")
+                    {
+                        GetComponent<AudioSource>().Play();
+                        hit.collider.gameObject.AddComponent<ButtonClickEffect>();
+                        ScoreManagerGINVO.Instance.ShowLeaderboard();
+                    }
+
                     if (hit.collider.name == "b_left")
                     {
                         curCar -= 1;
